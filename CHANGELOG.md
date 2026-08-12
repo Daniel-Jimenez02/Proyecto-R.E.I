@@ -5,7 +5,7 @@
 
 ---
 
-## 12/08/2026
+## 11/08/2026
 
 **Actividad:** Instalación del sistema operativo.
 
