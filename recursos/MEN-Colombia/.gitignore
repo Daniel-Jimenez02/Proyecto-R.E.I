@@ -1,0 +1,50 @@
+# ---------------------------------------------------------------------------
+# Los documentos descargados NO se versionan.
+#
+# Son 6,16 GB y 18 de ellos superan los 100 MB, el limite duro de GitHub. El
+# repositorio guarda el inventario y los scripts: cualquiera puede reconstruir
+# el archivo completo ejecutando el pipeline. Ver README.md.
+# ---------------------------------------------------------------------------
+
+ASIGNATURAS/
+00_TRANSVERSALES/
+
+# PUBLICACION/ SI se versiona: son las cartillas recomprimidas, ya bajo el limite
+# de 100 MB por archivo. La genera preparar_publicacion.py. No la ignores.
+
+# Estructura antigua por area educativa, por si se revierte la reorganizacion
+01_EDUCACION_INICIAL/
+02_PREESCOLAR/
+03_BASICA_PRIMARIA/
+04_BASICA_SECUNDARIA/
+05_EDUCACION_MEDIA/
+06_EDUCACION_SUPERIOR/
+07_FORMACION_DOCENTE/
+08_INCLUSION/
+09_EDUCACION_RURAL/
+10_EVALUACION/
+11_CURRICULO_Y_REFERENTES/
+12_CONVIVENCIA_ESCOLAR/
+13_TECNOLOGIA_Y_EDUCACION/
+14_CALIDAD_EDUCATIVA/
+15_POLITICA_EDUCATIVA/
+16_INVESTIGACION/
+17_RECURSOS_PEDAGOGICOS/
+99_OTROS/
+
+# Restos de ejecucion
+*.invalido
+*.parcial
+*.tmp
+MEN_Colombia.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
